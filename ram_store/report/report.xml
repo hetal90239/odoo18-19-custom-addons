@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="report_template" model="ir.actions.report">
+        <field name="name">estimate report</field>
+        <field name="model">account.move</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">ram_store.estimate_report_template</field>
+         <field name="report_file">ram_store.estimate_report_template</field>
+        <field name="binding_model_id" ref="account.model_account_move"/>
+        <field name="binding_type">report</field>
+
+
+    </record>
+
+
+</odoo>

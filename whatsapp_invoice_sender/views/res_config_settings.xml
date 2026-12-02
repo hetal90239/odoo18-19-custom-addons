@@ -1,0 +1,64 @@
+<odoo>
+    <record id="res_config_settings_view_form_whatsapp_invoice" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.whatsapp.invoice</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <div class="app_settings_block" data-string="WhatsApp Invoice" string="WhatsApp Invoice" data-key="whatsapp_invoice_sender">
+                    <h2>WhatsApp Invoice</h2>
+                    <div class="row mt16 o_settings_container">
+                        <div class="col-12 col-lg-6 o_setting_box">
+                            <div class="o_setting_left_pane" />
+                            <div class="o_setting_right_pane">
+                                <label for="whatsapp_endpoint_url" />
+                                <div class="text-muted">Endpoint for sending WhatsApp files.</div>
+                                <field name="whatsapp_endpoint_url" />
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box">
+                            <div class="o_setting_left_pane" />
+                            <div class="o_setting_right_pane">
+                                <label for="whatsapp_basic_auth" />
+                                <div class="text-muted">Full Authorization header value.</div>
+                                <field name="whatsapp_basic_auth" password="True" />
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box">
+                            <div class="o_setting_left_pane" />
+                            <div class="o_setting_right_pane">
+                                <label for="whatsapp_default_caption" />
+                                <div class="text-muted">Caption prefix when sending invoices.</div>
+                                <field name="whatsapp_default_caption" />
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box">
+                            <div class="o_setting_left_pane" />
+                            <div class="o_setting_right_pane">
+                                <label for="whatsapp_report_name" />
+                                <div class="text-muted">Technical report_name to render.</div>
+                                <field name="whatsapp_report_name" />
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box">
+                            <div class="o_setting_left_pane" />
+                            <div class="o_setting_right_pane">
+                                <label for="whatsapp_device_id" />
+                                <div class="text-muted">Device ID for the WhatsApp API header.</div>
+                                <field name="whatsapp_device_id" />
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box">
+                            <div class="o_setting_left_pane" />
+                            <div class="o_setting_right_pane">
+                                <label for="whatsapp_is_forwarded" />
+                                <div class="text-muted">Send with is_forwarded flag.</div>
+                                <field name="whatsapp_is_forwarded" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_move_form_inherit_balance" model="ir.ui.view">
+        <field name="name">account.move.form.inherit.balance</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+
+            <!-- Terms & Conditions block પછી add -->
+             <xpath expr="//field[@name='narration']" position="after">
+
+
+                   <group string="Customer Balance Info">
+                    <field name="opening_balance"/>
+                    <field name="this_bill"/>
+                    <field name="closing_balance"/>
+                </group>
+
+
+
+
+            </xpath>
+
+        </field>
+    </record>
+</odoo>

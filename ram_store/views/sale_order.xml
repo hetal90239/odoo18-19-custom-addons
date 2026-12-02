@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+<record id="view_quantity_form_inherit" model="ir.ui.view">
+    <field name="name">quantity.form.inherit</field>
+    <field name="model">sale.order</field>
+    <field name="inherit_id" ref="sale.view_order_form"/>
+    <field name="arch" type="xml">
+
+       <xpath expr="//field[@name='order_line']/list/field[@name='tax_ids']" position="after">
+
+        <field name="box_quantity"/>
+        <field name="per_items_box"/>
+        <field name="total_items" readonly="1"/>
+
+
+
+
+
+        </xpath>
+
+    </field>
+</record>
+    </data>
+</odoo>

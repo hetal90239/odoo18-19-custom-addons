@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+<record id="view_invoice_form_inherit" model="ir.ui.view">
+    <field name="name">account.move.inherit</field>
+    <field name="model">account.move</field>
+    <field name="inherit_id" ref="account.view_move_form"/>
+    <field name="arch" type="xml">
+
+    <xpath expr="//field[@name='invoice_line_ids']/list/field[@name='quantity']" position="before">
+        <field name="no_of_box"/>
+
+
+
+
+
+
+        </xpath>
+
+    </field>
+</record>
+    </data>
+<!--     <record id="view_invoice_tree_inherited" model="ir.ui.view">-->
+<!--        <field name="name">account.move.tree</field>-->
+<!--        <field name="model">account.move</field>-->
+<!--        <field name="inherit_id" ref="account.view_invoice_tree"/>-->
+<!--        <field name="arch" type="xml">-->
+<!--            <xpath expr="//field[@name='invoice_date']" position="after">-->
+<!--                 <field name="box_quantity"/>-->
+<!--        <field name="per_items_box"/>-->
+<!--        <field name="total_items"/>-->
+
+<!--            </xpath>-->
+<!--        </field>-->
+<!--    </record>-->
+</odoo>

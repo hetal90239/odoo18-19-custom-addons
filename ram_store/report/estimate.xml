@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <template id="estimate_report_template">
+
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+
+                <div class="page" style="margin:0; padding:0; font-family:Arial;">
+
+                    <table style="width:100%; border-collapse:collapse; border:2px solid #000;">
+
+                        <!-- HEADER -->
+                        <tr>
+                            <td colspan="3"
+                                style="border-bottom:1px solid #000; text-align:center; font-size:18px; font-weight:bold; padding:10px;">
+                                ESTIMATE
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="3"
+                                style="border-bottom:1px solid #000; text-align:center; font-size:16px; font-weight:bold; padding:8px;">
+                                ESTIMATE
+                            </td>
+                        </tr>
+
+                        <!-- DEBIT / INVOICE / ORIGINAL -->
+                        <tr>
+                            <td style="border-bottom:1px solid #000; padding:10px; text-align:left; font-size:20px; font-weight:bold;">
+                                Debit Memo
+                            </td>
+                            <td style="border-bottom:1px solid #000; padding:10px; text-align:center; font-size:20px; font-weight:bold;">
+                                Invoice
+                            </td>
+                            <td style="border-bottom:1px solid #000; padding:10px; text-align:right; font-size:20px; font-weight:bold;">
+                               Original
+                            </td>
+                        </tr>
+
+                        <!-- PARTY + INVOICE -->
+                        <tr>
+                            <!-- LEFT -->
+                            <td colspan="2"
+                                style="border-bottom:1px solid #000; border-right:1px solid #000; padding:10px; vertical-align:top;">
+
+                                <div style="height:70px;">
+                                    <strong>M/s. :</strong>
+                                    Dolubhai
+                                </div>
+
+                                Rajkot
+                            </td>
+
+                            <!-- RIGHT -->
+                            <td style="border-bottom:1px solid #000; padding:10px; vertical-align:top;">
+
+                                <div style="padding-bottom:5px;">
+                                    <strong>Inv. No. :</strong>
+                                    1485
+                                </div>
+
+                                <div style="border-bottom:1px solid #000; margin-top:5px; padding-top:5px;">
+                                    <strong>Date :</strong>
+                                    29/10/2025
+                                </div>
+
+                            </td>
+                        </tr>
+
+                        <!-- PRODUCT TABLE -->
+                        <tr>
+                            <td colspan="3" style="padding:0;">
+
+                                <table style="width:100%; border-collapse:collapse;">
+
+                                    <thead>
+                                        <tr>
+                                            <th style="border:1px solid #000;">Sr</th>
+                                            <th style="border:1px solid #000;">Product Name</th>
+                                            <th style="border:1px solid #000;">Crtn</th>
+                                            <th style="border:1px solid #000;">Qty</th>
+                                            <th style="border:1px solid #000;">Rate</th>
+                                            <th style="border:1px solid #000;">Amount</th>
+                                        </tr>
+                                    </thead>
+
+                                    <tbody>
+
+                                        <tr>
+                                            <td style="border-right:1px solid #000;">1</td>
+                                            <td style="border-right:1px solid #000;">Popo Jelly Rs.2 Jar - 12</td>
+                                            <td style="border-right:1px solid #000; text-align:center;">2</td>
+                                            <td style="border-right:1px solid #000; text-align:center;">24</td>
+                                            <td style="border-right:1px solid #000; text-align:center;">1.05</td>
+                                            <td style="border-right:1px solid #000; text-align:right;">25.20</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td style="border-right:1px solid #000;">2</td>
+                                            <td style="border-right:1px solid #000;">Banana Rs.5 - 24</td>
+                                            <td style="border-right:1px solid #000; text-align:center;">3</td>
+                                            <td style="border-right:1px solid #000; text-align:center;">72</td>
+                                            <td style="border-right:1px solid #000; text-align:center;">0.99</td>
+                                            <td style="border-right:1px solid #000; text-align:right;">71.28</td>
+                                        </tr>
+
+                                        <!-- TOTAL ROW -->
+                                        <tr>
+
+
+                                            <td colspan="2" style="border:1px solid #000; text-align:right;">
+                                                <strong>Total</strong>
+                                            </td>
+
+                                            <td style="border:1px solid #000; text-align:center;">
+                                                <strong>96</strong>
+                                            </td>
+                                            <td style="border:1px solid #000; text-align:center;">
+                                                <strong>96</strong>
+                                            </td>
+                                            <td colspan="2" style="border:1px solid #000; text-align:center;"></td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+                                <tr>
+                                    <td colspan="3" style="padding:0;">
+
+                                        <table style="width:100%; border-collapse:collapse;">
+
+                                            <tr>
+                                                <!-- LEFT SIDE -->
+                                                <td style="width:60%; border:1px solid #000; padding:10px; vertical-align:top;">
+
+                                                    <strong>Rs. (in words) :</strong>
+                                                    <br/>
+                                                    Three Hundred Thirty And Seventy Two Paise Only
+
+                                                    <br/>
+                                                    <br/>
+
+                                                    <table style="width:100%; border-collapse:collapse;">
+
+                                                        <tr style="border-top:1px solid #000;">
+                                                            <td style="padding:5px;">Op. Balance</td>
+                                                            <td style="padding:5px; text-align:right;">4532.24 DB</td>
+                                                        </tr>
+
+                                                        <tr>
+                                                            <td style="padding:5px;">This Bill</td>
+                                                            <td style="padding:5px; text-align:right;">330.72 DB</td>
+                                                        </tr>
+
+                                                        <tr>
+                                                            <td style="padding:5px;">Cl. Balance</td>
+                                                            <td style="padding:5px; text-align:right;">4862.96 DB</td>
+                                                        </tr>
+
+                                                    </table>
+
+                                                </td>
+
+                                                <!-- RIGHT SIDE -->
+                                                <td style="width:40%; border-left:1px solid #000; border-top:1px solid #000;">
+
+                                                    <table style="width:100%; border-collapse:collapse;">
+
+                                                        <tr style="border-bottom:1px solid #000;height:20px;">
+                                                            <td style="padding:5px;">Total</td>
+                                                            <td style="padding:5px; text-align:right;">330.72</td>
+                                                        </tr>
+                                                        <tr style="border-bottom:1px solid #000;height:50px;">
+                                                            <td style="padding:5px;"></td>
+                                                            <td style="padding:5px; text-align:right;"></td>
+                                                        </tr>
+
+                                                        <tr style="height:50px;">
+                                                            <td style="padding:5px; border-top:1px solid #000;">
+                                                                <strong>Gr. Total</strong>
+                                                            </td>
+                                                            <td style="padding:5px; text-align:right; border-top:1px solid #000;">
+                                                                <strong>330.72</strong>
+                                                            </td>
+                                                        </tr>
+
+                                                    </table>
+
+                                                </td>
+
+                                            </tr>
+
+
+                                        </table>
+
+                                    </td>
+                                </tr>
+                            </td>
+
+
+                        </tr>
+                        <tr style="height:50px;">
+                            <td colspan="3" style="border:1px solid #000; padding:10px;">
+                                <strong>Note:</strong>
+                            </td>
+                        </tr>
+                        <!-- TOTAL + WORDS SECTION -->
+
+
+                    </table>
+
+                </div>
+
+            </t>
+        </t>
+
+    </template>
+</odoo>
